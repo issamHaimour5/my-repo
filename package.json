@@ -1,0 +1,28 @@
+{
+  "name": "root",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "color-convert": "^2.0.1",
+    "color-name": "^1.1.4",
+    "get-caller-file": "^2.0.5",
+    "isexe": "^2.0.0",
+    "merge-stream": "^2.0.0",
+    "npm": "^11.21.1",
+    "require-directory": "^2.1.1",
+    "shebang-regex": "^3.0.0"
+  },
+  "devDependencies": {
+    "@semantic-release/changelog": "*",
+    "@semantic-release/git": "*",
+    "conventional-changelog-conventionalcommits": "*",
+    "semantic-release": "*"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
