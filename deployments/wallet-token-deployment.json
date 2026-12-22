@@ -1,0 +1,11 @@
+{
+  "updated_at_utc": "2026-12-22T12:16:51.070608+00:00",
+  "network": "bsc-mainnet",
+  "chain_id": 56,
+  "standard": "ERC-20/BEP-20",
+  "contract_address": "0xYOUR_DEPLOYED_CONTRACT",
+  "deploy_tx_hash": "0xYOUR_DEPLOY_TX_HASH",
+  "block_number": 12345678,
+  "source": "wallet-deploy",
+  "verified_on_chain": true
+}
