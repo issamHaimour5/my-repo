@@ -1,0 +1,27 @@
+{
+  "updated_at_utc": "2026-12-22T12:17:28.241532+00:00",
+  "rpc": "http://127.0.0.1:8545",
+  "network": "anvil-local",
+  "token": "0x7f4a0Eac83CB7A907192a262104FbC4751a97dB5",
+  "owner": "0x36A68bFA39d54486f13d65F156D3d5d7e1D75EE6",
+  "dest": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "sample_decoded_balance": {
+    "hex": "0x3635c9adc5dea00000",
+    "raw": 1000000000000000000000,
+    "tokens": 1000.0
+  },
+  "verified_on_chain": true,
+  "block_number": "0x...",
+  "last_tx_hash": "0x...",
+  "balances": {
+    "dest_hex": "0x3635c9adc5dea00000",
+    "dest_raw": 1000000000000000000000,
+    "dest_tokens": 1000.0,
+    "owner_hex": "0x0",
+    "owner_raw": 0,
+    "owner_tokens": 0.0
+  },
+  "source": "wallet-tx",
+  "chain_id": 56,
+  "contract_address": "0x7f4a0Eac83CB7A907192a262104FbC4751a97dB5"
+}
