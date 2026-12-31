@@ -1,6 +1,6 @@
 {
   "name": "TRON Custom Token Registry",
-  "timestamp": "2026-12-31T19:44:26.281Z",
+  "timestamp": "2026-12-31T21:05:04.101Z",
   "version": {
     "major": 1,
     "minor": 0,
@@ -14,7 +14,7 @@
       "symbol": "USDT",
       "name": "Tether USD",
       "decimals": 6,
-      "logoURI": "https://raw.githubusercontent.com/issamHaimour5/my-repo/main/logos/custom-token.png"
+      "logoURI": "https://raw.githubusercontent.com/issamHaimour5/my-repo/main/token-registry/logos/custom-token.png"
     }
   ]
 }
